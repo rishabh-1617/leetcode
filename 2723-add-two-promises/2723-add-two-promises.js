@@ -4,9 +4,9 @@
  * @return {Promise}
  */
 var addTwoPromises = async function(promise1, promise2) {
-    const[value1, value2] = await Promise.all([promise1, promise2]);
-
-    return value1 + value2
+    const x= await promise1;
+    const y= await promise2;
+    return x+y;
 };
 
 /**
