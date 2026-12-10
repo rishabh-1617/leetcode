@@ -6,7 +6,7 @@
 class Solution:
     def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
         # Recursion
-        """
+        
         if not list1 or not list2:
             return list1 if list1 else list2
         
@@ -36,3 +36,4 @@ class Solution:
             cur.next = list2
         
         return dummy.next
+        """
