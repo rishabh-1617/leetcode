@@ -1,5 +1,6 @@
 class Solution:
     def findMaxK(self, nums: list[int]) -> int:
+        """
         # Two Pointers and Sorting
         nums.sort()
         i = 0
@@ -12,6 +13,17 @@ class Solution:
             else:
                 j -= 1
         return -1
+        """
+        
+        # Hash Set
+        seen = set()
+        maxi = -1
+
+        for num in nums:
+            if -num in seen:
+                maxi = max(maxi, abs(num))
+            seen.add(num)
+        return maxi
 
         # Brute Force
         """
